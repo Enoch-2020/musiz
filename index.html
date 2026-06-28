@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elena Vasquez | Contemporary Dance Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@200;300;400;500;600;700&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════ LOADER ══════════════ -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo"><span>E</span><span>V</span></div>
+      <div class="loader-track"><div class="loader-bar" id="loaderBar"></div></div>
+      <p class="loader-label">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- ══════════════ CURSOR ══════════════ -->
+  <div id="cursor"></div>
+  <div id="cursorFollower"></div>
+
+  <!-- ══════════════ NAV ══════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Elena<span>Vasquez</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#classes" class="nav-link">Classes</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#instructors" class="nav-link">Team</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button id="navBookBtn" class="nav-cta">Book Now</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="mob-close" id="mobClose">✕</button>
+    <ul>
+      <li><a href="#about"       class="m-link">About</a></li>
+      <li><a href="#classes"     class="m-link">Classes</a></li>
+      <li><a href="#events"      class="m-link">Events</a></li>
+      <li><a href="#gallery"     class="m-link">Gallery</a></li>
+      <li><a href="#instructors" class="m-link">Team</a></li>
+      <li><a href="#blog"        class="m-link">Blog</a></li>
+      <li><a href="#contact"     class="m-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-video-wrap">
+      <video id="heroVideo" autoplay muted loop playsinline>
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-dancer-in-the-dark-back-view-1038-large.mp4" type="video/mp4" />
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-dancing-and-spinning-in-a-dark-studio-39881-large.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-body">
+      <p class="hero-eyebrow"><span class="h-line"></span>Contemporary Dance Artist<span class="h-line"></span></p>
+      <h1 class="hero-heading">
+        <span class="hw">Elena</span>
+        <span class="hw italic">Vasquez</span>
+      </h1>
+      <p class="hero-sub">Where the body becomes the poem</p>
+      <div class="hero-actions">
+        <a href="#classes" class="btn-gold">Explore Classes</a>
+        <a href="#reel" class="btn-outline"><span class="play-tri">▶</span> Watch Reel</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hs-bar"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-side-socials">
+      <a href="#">IG</a>
+      <a href="#">YT</a>
+      <a href="#">VM</a>
+    </div>
+  </section>
+
+  <!-- ══════════════ MARQUEE ══════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-inner">
+      <span>Ballet</span><em>✦</em><span>Contemporary</span><em>✦</em>
+      <span>Hip Hop</span><em>✦</em><span>Salsa</span><em>✦</em>
+      <span>Jazz</span><em>✦</em><span>Modern Dance</span><em>✦</em>
+      <span>Ballet</span><em>✦</em><span>Contemporary</span><em>✦</em>
+      <span>Hip Hop</span><em>✦</em><span>Salsa</span><em>✦</em>
+      <span>Jazz</span><em>✦</em><span>Modern Dance</span><em>✦</em>
+    </div>
+  </div>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section id="about" class="sec">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-main" data-tilt data-tilt-max="6" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.12">
+            <img src="https://picsum.photos/seed/aboutdancer/600/780" alt="Elena Vasquez" />
+          </div>
+          <div class="about-img-float" data-tilt data-tilt-max="10" data-tilt-speed="300">
+            <img src="https://picsum.photos/seed/dancer-float/340/420" alt="Elena in motion" />
+          </div>
+          <div class="about-badge-ring">
+            <div class="badge-inner">
+              <span class="bn">12+</span>
+              <span class="bl">Years<br>Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="sec-label">About Me</p>
+          <h2 class="sec-title">Discover the Rhythm That<br><em>Awakens Your Soul</em></h2>
+          <div class="gold-line"></div>
+          <p class="body-p">Elena Vasquez is an award-winning contemporary dance artist and choreographer based in San Francisco. Trained at the SF Conservatory of Dance and the Alvin Ailey American Dance Theater, she has graced stages across 18 countries and 4 continents.</p>
+          <p class="body-p">Her work sits at the intersection of contemporary technique, West African rhythm, and embodied storytelling — always returning to one question: <em>what does the body remember that the mind forgets?</em></p>
+          <div class="about-checks">
+            <div class="check-item"><span class="chk">✓</span>Award-winning choreographer</div>
+            <div class="check-item"><span class="chk">✓</span>International touring artist</div>
+            <div class="check-item"><span class="chk">✓</span>Master-class instructor</div>
+            <div class="check-item"><span class="chk">✓</span>Workshop & residency programs</div>
+          </div>
+          <a href="#contact" class="btn-gold">Know More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CLASSES ══════════════ -->
+  <section id="classes" class="sec sec-dark">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">What We Offer</p>
+        <h2 class="sec-title">Our Dance <em>Styles</em></h2>
+        <p class="sec-sub">From classical ballet to urban hip-hop — find your rhythm</p>
+      </div>
+      <div class="class-tabs" id="classTabs">
+        <button class="tab-btn active" data-filter="all">All Styles</button>
+        <button class="tab-btn" data-filter="classical">Classical</button>
+        <button class="tab-btn" data-filter="latin">Latin</button>
+        <button class="tab-btn" data-filter="urban">Urban</button>
+        <button class="tab-btn" data-filter="fusion">Fusion</button>
+      </div>
+      <div class="classes-grid" id="classesGrid">
+        <div class="class-card" data-cat="classical" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.08">
+          <div class="cc-img"><img src="https://picsum.photos/seed/ballet-cls/520/360" alt="Ballet" /><div class="cc-overlay"><span>Explore →</span></div></div>
+          <div class="cc-body">
+            <div class="cc-level">Beginner · Advanced</div>
+            <h3 class="cc-name">Ballet</h3>
+            <p class="cc-desc">Grace, precision, and strength — the foundation of all dance forms.</p>
+            <div class="cc-meta"><span>60 min</span><span>$45/session</span></div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="urban" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.08">
+          <div class="cc-img"><img src="https://picsum.photos/seed/hiphop-cls/520/360" alt="Hip Hop" /><div class="cc-overlay"><span>Explore →</span></div></div>
+          <div class="cc-body">
+            <div class="cc-level">All Levels</div>
+            <h3 class="cc-name">Hip Hop</h3>
+            <p class="cc-desc">Unleash energy through rhythm, flow, and authentic street-style movement.</p>
+            <div class="cc-meta"><span>60 min</span><span>$35/session</span></div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="fusion" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.08">
+          <div class="cc-img"><img src="https://picsum.photos/seed/contemp-cls/520/360" alt="Contemporary" /><div class="cc-overlay"><span>Explore →</span></div></div>
+          <div class="cc-body">
+            <div class="cc-level">Intermediate</div>
+            <h3 class="cc-name">Contemporary</h3>
+            <p class="cc-desc">Expressive movement that blurs boundaries between technique and emotion.</p>
+            <div class="cc-meta"><span>75 min</span><span>$50/session</span></div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="latin" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.08">
+          <div class="cc-img"><img src="https://picsum.photos/seed/salsa-cls/520/360" alt="Salsa" /><div class="cc-overlay"><span>Explore →</span></div></div>
+          <div class="cc-body">
+            <div class="cc-level">Beginner · Intermediate</div>
+            <h3 class="cc-name">Salsa</h3>
+            <p class="cc-desc">Fire, passion, and irresistible Latin rhythm — on and off the dance floor.</p>
+            <div class="cc-meta"><span>60 min</span><span>$40/session</span></div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="classical" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.08">
+          <div class="cc-img"><img src="https://picsum.photos/seed/jazz-cls/520/360" alt="Jazz" /><div class="cc-overlay"><span>Explore →</span></div></div>
+          <div class="cc-body">
+            <div class="cc-level">All Levels</div>
+            <h3 class="cc-name">Jazz</h3>
+            <p class="cc-desc">Syncopation, isolations, and theatrical flair — pure American art form.</p>
+            <div class="cc-meta"><span>60 min</span><span>$38/session</span></div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="fusion" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.08">
+          <div class="cc-img"><img src="https://picsum.photos/seed/modern-cls/520/360" alt="Modern" /><div class="cc-overlay"><span>Explore →</span></div></div>
+          <div class="cc-body">
+            <div class="cc-level">Intermediate · Advanced</div>
+            <h3 class="cc-name">Modern</h3>
+            <p class="cc-desc">Fluid, grounded, and deeply personal — movement as self-expression.</p>
+            <div class="cc-meta"><span>75 min</span><span>$48/session</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENTS ══════════════ -->
+  <section id="events" class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">Calendar</p>
+        <h2 class="sec-title">Upcoming <em>Events</em></h2>
+        <p class="sec-sub">Join us for electrifying performances, vibrant showcases, and unforgettable nights</p>
+      </div>
+      <div class="events-grid">
+
+        <div class="event-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="ev-img">
+            <img src="https://picsum.photos/seed/ev1/540/300" alt="Saudade" />
+            <div class="ev-badge">12<br><span>Jul</span></div>
+          </div>
+          <div class="ev-body">
+            <div class="ev-countdown" data-date="2026-07-12T20:00:00">
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Days</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Hrs</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Min</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Sec</span></div>
+            </div>
+            <h3 class="ev-title">Saudade — World Premiere</h3>
+            <p class="ev-desc">A 28-minute solo exploring longing, memory, and the body's silent language.</p>
+            <div class="ev-foot">
+              <span class="ev-price">$80</span>
+              <button class="btn-book-ev" data-event="Saudade — World Premiere">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="ev-img">
+            <img src="https://picsum.photos/seed/ev2/540/300" alt="Bay Area Dance Week" />
+            <div class="ev-badge">28<br><span>Jul</span></div>
+          </div>
+          <div class="ev-body">
+            <div class="ev-countdown" data-date="2026-07-28T19:00:00">
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Days</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Hrs</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Min</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Sec</span></div>
+            </div>
+            <h3 class="ev-title">Bay Area Dance Week</h3>
+            <p class="ev-desc">A week-long festival celebrating diversity in movement across the Bay Area.</p>
+            <div class="ev-foot">
+              <span class="ev-price">$50</span>
+              <button class="btn-book-ev" data-event="Bay Area Dance Week">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="ev-img">
+            <img src="https://picsum.photos/seed/ev3/540/300" alt="Tides Touring" />
+            <div class="ev-badge">09<br><span>Aug</span></div>
+          </div>
+          <div class="ev-body">
+            <div class="ev-countdown" data-date="2026-08-09T20:00:00">
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Days</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Hrs</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Min</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Sec</span></div>
+            </div>
+            <h3 class="ev-title">Tides — Touring Performance</h3>
+            <p class="ev-desc">A full ensemble piece tracing water's journey from mountain to sea.</p>
+            <div class="ev-foot">
+              <span class="ev-price">$60</span>
+              <button class="btn-book-ev" data-event="Tides Touring">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="ev-img">
+            <img src="https://picsum.photos/seed/ev4/540/300" alt="New Works" />
+            <div class="ev-badge">22<br><span>Sep</span></div>
+          </div>
+          <div class="ev-body">
+            <div class="ev-countdown" data-date="2026-09-22T19:30:00">
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Days</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Hrs</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Min</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Sec</span></div>
+            </div>
+            <h3 class="ev-title">New Works Festival</h3>
+            <p class="ev-desc">LINES Ballet presents cutting-edge works from Bay Area choreographers.</p>
+            <div class="ev-foot">
+              <span class="ev-price">$70</span>
+              <button class="btn-book-ev" data-event="New Works Festival">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="ev-img">
+            <img src="https://picsum.photos/seed/ev5/540/300" alt="Masterclass" />
+            <div class="ev-badge">10<br><span>Oct</span></div>
+          </div>
+          <div class="ev-body">
+            <div class="ev-countdown" data-date="2026-10-10T10:00:00">
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Days</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Hrs</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Min</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Sec</span></div>
+            </div>
+            <h3 class="ev-title">Contemporary Masterclass</h3>
+            <p class="ev-desc">One-day intensive exploring embodied technique with Elena Vasquez.</p>
+            <div class="ev-foot">
+              <span class="ev-price">$120</span>
+              <button class="btn-book-ev" data-event="Contemporary Masterclass">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="ev-img">
+            <img src="https://picsum.photos/seed/ev6/540/300" alt="Winter Showcase" />
+            <div class="ev-badge">14<br><span>Dec</span></div>
+          </div>
+          <div class="ev-body">
+            <div class="ev-countdown" data-date="2026-12-14T20:00:00">
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Days</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Hrs</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Min</span></div>
+              <div class="cd"><span class="cdv">00</span><span class="cdl">Sec</span></div>
+            </div>
+            <h3 class="ev-title">Winter Showcase 2026</h3>
+            <p class="ev-desc">Year-end showcase featuring student and professional performances.</p>
+            <div class="ev-foot">
+              <span class="ev-price">$45</span>
+              <button class="btn-book-ev" data-event="Winter Showcase 2026">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ GALLERY ══════════════ -->
+  <section id="gallery" class="sec sec-dark">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">Photography</p>
+        <h2 class="sec-title">Our <em>Gallery</em></h2>
+        <p class="sec-sub">Where every image tells a story of rhythm, passion, and performance</p>
+      </div>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item gal-tall"><img src="https://picsum.photos/seed/g1/500/700" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item"><img src="https://picsum.photos/seed/g2/500/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item"><img src="https://picsum.photos/seed/g3/500/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item gal-wide"><img src="https://picsum.photos/seed/g4/900/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item gal-tall"><img src="https://picsum.photos/seed/g5/500/700" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item"><img src="https://picsum.photos/seed/g6/500/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item"><img src="https://picsum.photos/seed/g7/500/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item gal-wide"><img src="https://picsum.photos/seed/g8/900/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+      <div class="gal-item"><img src="https://picsum.photos/seed/g9/500/330" alt="" /><div class="gal-hover"><span>+</span></div></div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <div class="lb-bg" id="lbBg"></div>
+      <div class="lb-box">
+        <button class="lb-close" id="lbClose">✕</button>
+        <button class="lb-nav lb-prev" id="lbPrev">‹</button>
+        <img src="" id="lbImg" alt="" />
+        <button class="lb-nav lb-next" id="lbNext">›</button>
+        <div class="lb-counter" id="lbCounter">1 / 9</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ VIDEO REEL ══════════════ -->
+  <section id="reel" class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">Film</p>
+        <h2 class="sec-title">Watch <em>Saudade</em></h2>
+      </div>
+    </div>
+    <div class="reel-wrap">
+      <img src="https://picsum.photos/seed/reelthumb/1400/680" alt="Reel thumbnail" class="reel-thumb" id="reelThumb" />
+      <div class="reel-dimmer"></div>
+      <div class="reel-play-btn" id="reelPlayBtn">
+        <div class="rpb-ring"></div>
+        <svg viewBox="0 0 80 80" class="rpb-svg">
+          <circle cx="40" cy="40" r="38" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <polygon points="32,24 58,40 32,56" fill="currentColor"/>
+        </svg>
+        <span>Play Reel</span>
+      </div>
+      <div class="reel-iframe-wrap" id="reelIframe" style="display:none">
+        <iframe src="" id="reelIframeEl" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      </div>
+    </div>
+    <p class="reel-caption">Saudade — Performance Film · Dir. Marco Rivera · 2024 · 28 min</p>
+  </section>
+
+  <!-- ══════════════ INSTRUCTORS ══════════════ -->
+  <section id="instructors" class="sec sec-dark">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">Our Team</p>
+        <h2 class="sec-title">Meet the <em>Instructors</em></h2>
+        <p class="sec-sub">Blending technique and creativity to shape every dancer's journey</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.12">
+          <div class="tc-img">
+            <img src="https://picsum.photos/seed/inst1-sq/400/400" alt="Elena Vasquez" />
+            <div class="tc-socials">
+              <a href="#">in</a><a href="#">tw</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="tc-info">
+            <h3 class="tc-name">Elena Vasquez</h3>
+            <p class="tc-role">Contemporary & Modern</p>
+          </div>
+        </div>
+        <div class="team-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.12">
+          <div class="tc-img">
+            <img src="https://picsum.photos/seed/inst2-sq/400/400" alt="Marcus Rivera" />
+            <div class="tc-socials">
+              <a href="#">in</a><a href="#">tw</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="tc-info">
+            <h3 class="tc-name">Marcus Rivera</h3>
+            <p class="tc-role">Hip Hop & Street</p>
+          </div>
+        </div>
+        <div class="team-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.12">
+          <div class="tc-img">
+            <img src="https://picsum.photos/seed/inst3-sq/400/400" alt="Sophia Chen" />
+            <div class="tc-socials">
+              <a href="#">in</a><a href="#">tw</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="tc-info">
+            <h3 class="tc-name">Sophia Chen</h3>
+            <p class="tc-role">Ballet & Jazz</p>
+          </div>
+        </div>
+        <div class="team-card" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.12">
+          <div class="tc-img">
+            <img src="https://picsum.photos/seed/inst4-sq/400/400" alt="Diego Santos" />
+            <div class="tc-socials">
+              <a href="#">in</a><a href="#">tw</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="tc-info">
+            <h3 class="tc-name">Diego Santos</h3>
+            <p class="tc-role">Salsa & Latin</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ STATS ══════════════ -->
+  <section id="stats">
+    <div class="stats-bg" id="statsBg">
+      <img src="https://picsum.photos/seed/statsbg/1600/600" alt="" />
+    </div>
+    <div class="stats-overlay"></div>
+    <div class="container stats-grid">
+      <div class="stat-box">
+        <div class="stat-num"><span class="counter" data-target="1240">0</span>+</div>
+        <div class="stat-lbl">Students Trained</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num"><span class="counter" data-target="34">0</span></div>
+        <div class="stat-lbl">Original Works</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num"><span class="counter" data-target="18">0</span></div>
+        <div class="stat-lbl">Countries Toured</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num"><span class="counter" data-target="9">0</span></div>
+        <div class="stat-lbl">Awards Won</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CTA BANNER ══════════════ -->
+  <section id="cta-banner">
+    <div class="ctab-bg">
+      <img src="https://picsum.photos/seed/ctabg/1600/700" alt="" />
+    </div>
+    <div class="ctab-overlay"></div>
+    <div class="container ctab-content">
+      <p class="sec-label">Competition Camp</p>
+      <h2 class="ctab-title">Dance Competition Camp.<br><em>Train Your Skills To The Max.</em></h2>
+      <p class="ctab-sub">Summer intensive · July 15 – August 15, 2026 · San Francisco, CA</p>
+      <a href="#contact" class="btn-gold">Register Now</a>
+    </div>
+  </section>
+
+  <!-- ══════════════ BLOG ══════════════ -->
+  <section id="blog" class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">News & Tips</p>
+        <h2 class="sec-title">Our Latest <em>Blog</em></h2>
+        <p class="sec-sub">Expert dance tips, training advice, and behind-the-scenes stories</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="bc-img"><img src="https://picsum.photos/seed/blog1/600/360" alt="" /><span class="bc-cat">Contemporary</span></div>
+          <div class="bc-body">
+            <div class="bc-meta"><span>Jun 12, 2026</span> · <span>Elena Vasquez</span></div>
+            <h3 class="bc-title">5 Ways to Deepen Your Floorwork Technique</h3>
+            <p class="bc-excerpt">The floor is not the limit — it is the canvas. Here is how to make the ground your most powerful partner in movement.</p>
+            <a href="#" class="bc-link">Read More →</a>
+          </div>
+        </div>
+        <div class="blog-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="bc-img"><img src="https://picsum.photos/seed/blog2/600/360" alt="" /><span class="bc-cat">Training</span></div>
+          <div class="bc-body">
+            <div class="bc-meta"><span>May 28, 2026</span> · <span>Marcus Rivera</span></div>
+            <h3 class="bc-title">Why Rest Days Are Part of Your Practice</h3>
+            <p class="bc-excerpt">Recovery is not the absence of training — it is training at the cellular level. Learn to embrace stillness.</p>
+            <a href="#" class="bc-link">Read More →</a>
+          </div>
+        </div>
+        <div class="blog-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+          <div class="bc-img"><img src="https://picsum.photos/seed/blog3/600/360" alt="" /><span class="bc-cat">Wellness</span></div>
+          <div class="bc-body">
+            <div class="bc-meta"><span>May 10, 2026</span> · <span>Sophia Chen</span></div>
+            <h3 class="bc-title">The Mental Side of Performance Preparation</h3>
+            <p class="bc-excerpt">Your body goes where your mind leads. Explore visualization, breath, and the psychology of peak performance.</p>
+            <a href="#" class="bc-link">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ TESTIMONIALS ══════════════ -->
+  <section id="testimonials" class="sec sec-dark">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">Testimonials</p>
+        <h2 class="sec-title">What People <em>Say</em></h2>
+        <p class="sec-sub">Hear from dancers, students, and press about their experience</p>
+      </div>
+      <div class="testi-wrap">
+        <div class="testi-track-outer" id="testiOuter">
+          <div class="testi-track" id="testiTrack">
+            <div class="testi-card"><div class="tq">"</div><p>Vasquez possesses a rare intelligence of movement — each phrase lands with absolute intention and devastating precision. One of the most compelling artists working today.</p><div class="tp"><img src="https://picsum.photos/seed/t1/80/80" alt="" /><div><strong>Brooklyn Simmons</strong><span>San Francisco Chronicle</span></div></div></div>
+            <div class="testi-card"><div class="tq">"</div><p>Training under Elena completely transformed my relationship with my body. She doesn't just teach steps — she teaches you to listen. My performance doubled in six months.</p><div class="tp"><img src="https://picsum.photos/seed/t2/80/80" alt="" /><div><strong>Niklas Romain</strong><span>Professional Instructor, LINES Ballet</span></div></div></div>
+            <div class="testi-card"><div class="tq">"</div><p>Technically flawless and emotionally unguarded. Her stage presence is magnetic and wholly original. A choreographic voice that is deeply personal and universally resonant.</p><div class="tp"><img src="https://picsum.photos/seed/t3/80/80" alt="" /><div><strong>Friendrich Gabriel</strong><span>Dance Magazine</span></div></div></div>
+            <div class="testi-card"><div class="tq">"</div><p>The Bay Area Dance Week was a revelation. Elena curates spaces where artists can truly take risks. I came for a workshop and left with a whole new artistic identity.</p><div class="tp"><img src="https://picsum.photos/seed/t4/80/80" alt="" /><div><strong>Amara Nwosu</strong><span>Dance Student, 3 years</span></div></div></div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="tctl" id="tPrev">←</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="tctl" id="tNext">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PARTNERS ══════════════ -->
+  <section id="partners" class="sec partners-sec">
+    <div class="container">
+      <p class="sec-label" style="text-align:center;margin-bottom:40px">Partners & Press</p>
+      <div class="partners-row">
+        <div class="plogo">SF Chronicle</div>
+        <div class="plogo">Dance Magazine</div>
+        <div class="plogo">The Guardian</div>
+        <div class="plogo">KQED Arts</div>
+        <div class="plogo">LINES Ballet</div>
+        <div class="plogo">ODC Theater</div>
+        <div class="plogo">Zellerbach Hall</div>
+        <div class="plogo">Yerba Buena</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section id="contact" class="sec sec-dark">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-label">Get In Touch</p>
+        <h2 class="sec-title">Let's Create <em>Together</em></h2>
+        <p class="sec-sub">Available for performances, residencies, workshops, and collaborations worldwide</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="cinfo-item">
+            <div class="cinfo-icon">📍</div>
+            <div><div class="cinfo-lbl">Location</div><div class="cinfo-val">4517 Washington Ave, San Francisco, CA 94103</div></div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon">📞</div>
+            <div><div class="cinfo-lbl">Phone</div><div class="cinfo-val">+1 (415) 555-9234</div></div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon">✉</div>
+            <div><div class="cinfo-lbl">Email</div><div class="cinfo-val">elena@vasquezdance.com</div></div>
+          </div>
+          <div class="contact-soc">
+            <a href="#" class="csoc">Instagram</a>
+            <a href="#" class="csoc">YouTube</a>
+            <a href="#" class="csoc">Vimeo</a>
+            <a href="#" class="csoc">Facebook</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="fg"><label>Full Name</label><input type="text" name="name" placeholder="Jane Smith" required /></div>
+            <div class="fg"><label>Email Address</label><input type="email" name="email" placeholder="jane@email.com" required /></div>
+          </div>
+          <div class="form-row">
+            <div class="fg"><label>Phone</label><input type="tel" name="phone" placeholder="+1 (555) 000-0000" /></div>
+            <div class="fg"><label>Inquiry Type</label>
+              <select name="type">
+                <option value="" disabled selected>Select type</option>
+                <option>Performance Booking</option>
+                <option>Residency / Teaching</option>
+                <option>Workshop</option>
+                <option>Collaboration</option>
+                <option>Press / Media</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg fg-full"><label>Message</label><textarea name="message" rows="5" placeholder="Tell me about your project or event…" required></textarea></div>
+          <button type="submit" class="btn-submit-form" id="submitBtn">Send Message <span class="btn-arr">→</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="fc">
+          <div class="foot-logo">Elena<span>Vasquez</span></div>
+          <p class="foot-about">Contemporary dance artist and choreographer based in San Francisco. Performing, teaching, and creating movement that matters.</p>
+          <div class="foot-soc">
+            <a href="#" class="fs">FB</a><a href="#" class="fs">IG</a><a href="#" class="fs">YT</a><a href="#" class="fs">VM</a>
+          </div>
+        </div>
+        <div class="fc">
+          <h4 class="foot-h">Quick Links</h4>
+          <ul class="foot-ul">
+            <li><a href="#about">About</a></li>
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="fc">
+          <h4 class="foot-h">Works</h4>
+          <ul class="foot-ul">
+            <li><a href="#">Saudade (2024)</a></li>
+            <li><a href="#">Echoes (2023)</a></li>
+            <li><a href="#">Tides (2023)</a></li>
+            <li><a href="#">Origins (2022)</a></li>
+            <li><a href="#">Breath (2022)</a></li>
+          </ul>
+        </div>
+        <div class="fc">
+          <h4 class="foot-h">Newsletter</h4>
+          <p class="foot-nl-p">Sign up for updates on performances and new work.</p>
+          <form class="foot-nl-form" onsubmit="return false">
+            <input type="email" placeholder="Your email address" />
+            <button type="submit">→</button>
+          </form>
+          <div class="foot-contact">
+            <p>📍 San Francisco, CA</p>
+            <p>📞 +1 (415) 555-9234</p>
+            <p>✉ elena@vasquezdance.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Elena Vasquez. All Rights Reserved.</p>
+        <p>Designed with passion for the art of dance.</p>
+      </div>
+    </div>
+    <button class="back-top" id="backTop" title="Back to top">↑</button>
+  </footer>
+
+  <!-- ══════════════ BOOKING MODAL ══════════════ -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-bg" id="modalBg"></div>
+    <div class="modal-box">
+
+      <!-- Close -->
+      <button class="modal-x" id="modalClose" aria-label="Close">✕</button>
+
+      <!-- Header -->
+      <div class="modal-header">
+        <div class="modal-icon">🎭</div>
+        <div>
+          <h3 class="modal-h" id="modalTitle">Book Your Experience</h3>
+          <p class="modal-tagline">Reserve your place — limited seats available</p>
+        </div>
+      </div>
+
+      <!-- Steps indicator -->
+      <div class="modal-steps">
+        <div class="mstep active" data-step="1"><span class="mstep-num">1</span><span class="mstep-lbl">Details</span></div>
+        <div class="mstep-line"></div>
+        <div class="mstep" data-step="2"><span class="mstep-num">2</span><span class="mstep-lbl">Contact</span></div>
+        <div class="mstep-line"></div>
+        <div class="mstep" data-step="3"><span class="mstep-num">3</span><span class="mstep-lbl">Confirm</span></div>
+      </div>
+
+      <form class="modal-form" id="bookingForm" onsubmit="handleBooking(event)" novalidate>
+
+        <!-- ── STEP 1: Event Details ── -->
+        <div class="mstep-panel active" id="mPanel1">
+          <div class="fg fg-full">
+            <label>Select Event / Class <span class="req">*</span></label>
+            <select name="event" id="modalEventSelect" required>
+              <option value="" disabled selected>— Choose an event or class —</option>
+              <optgroup label="Upcoming Events">
+                <option value="Saudade — World Premiere"        data-price="80">Saudade — World Premiere · Jul 12 · $80</option>
+                <option value="Bay Area Dance Week"             data-price="50">Bay Area Dance Week · Jul 28 · $50</option>
+                <option value="Tides Touring Performance"       data-price="60">Tides — Touring Performance · Aug 9 · $60</option>
+                <option value="New Works Festival"              data-price="70">New Works Festival · Sep 22 · $70</option>
+                <option value="Contemporary Masterclass"        data-price="120">Contemporary Masterclass · Oct 10 · $120</option>
+                <option value="Winter Showcase 2026"            data-price="45">Winter Showcase 2026 · Dec 14 · $45</option>
+              </optgroup>
+              <optgroup label="Ongoing Classes">
+                <option value="Ballet Class"       data-price="45">Ballet Class · $45/session</option>
+                <option value="Hip Hop Class"      data-price="35">Hip Hop Class · $35/session</option>
+                <option value="Contemporary Class" data-price="50">Contemporary Class · $50/session</option>
+                <option value="Salsa Class"        data-price="40">Salsa Class · $40/session</option>
+                <option value="Jazz Class"         data-price="38">Jazz Class · $38/session</option>
+                <option value="Modern Class"       data-price="48">Modern Class · $48/session</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="fg fg-full">
+            <label>Preferred Date <span class="req">*</span></label>
+            <input type="date" name="date" id="modalDate" required min="" />
+          </div>
+
+          <!-- Ticket counter -->
+          <div class="fg fg-full">
+            <label>Number of Tickets</label>
+            <div class="ticket-counter">
+              <button type="button" class="tc-btn" id="tcMinus">−</button>
+              <input type="number" name="qty" id="ticketQty" value="1" min="1" max="20" readonly />
+              <button type="button" class="tc-btn" id="tcPlus">+</button>
+              <span class="tc-note">Max 20 per booking</span>
+            </div>
+          </div>
+
+          <!-- Price summary -->
+          <div class="price-summary" id="priceSummary" style="display:none">
+            <div class="ps-row">
+              <span class="ps-label">Unit Price</span>
+              <span class="ps-val" id="psUnit">$0</span>
+            </div>
+            <div class="ps-row">
+              <span class="ps-label">Tickets</span>
+              <span class="ps-val" id="psQty">× 1</span>
+            </div>
+            <div class="ps-row ps-total">
+              <span class="ps-label">Total</span>
+              <span class="ps-val" id="psTotal">$0</span>
+            </div>
+          </div>
+
+          <div class="mstep-nav">
+            <button type="button" class="btn-step-next" id="step1Next">Continue <span>→</span></button>
+          </div>
+        </div>
+
+        <!-- ── STEP 2: Contact Info ── -->
+        <div class="mstep-panel" id="mPanel2">
+          <div class="form-row-2">
+            <div class="fg">
+              <label>First Name <span class="req">*</span></label>
+              <input type="text" name="fname" id="mFname" placeholder="Jane" required />
+            </div>
+            <div class="fg">
+              <label>Last Name <span class="req">*</span></label>
+              <input type="text" name="lname" id="mLname" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="fg fg-full">
+            <label>Email Address <span class="req">*</span></label>
+            <input type="email" name="email" id="mEmail" placeholder="jane@email.com" required />
+          </div>
+          <div class="fg fg-full">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" id="mPhone" placeholder="+1 (555) 000-0000" />
+          </div>
+          <div class="fg fg-full">
+            <label>Special Requests</label>
+            <textarea name="notes" id="mNotes" rows="3" placeholder="Accessibility needs, dietary requirements, or anything else we should know…"></textarea>
+          </div>
+          <div class="mstep-nav two">
+            <button type="button" class="btn-step-back" id="step2Back">← Back</button>
+            <button type="button" class="btn-step-next" id="step2Next">Continue <span>→</span></button>
+          </div>
+        </div>
+
+        <!-- ── STEP 3: Confirm ── -->
+        <div class="mstep-panel" id="mPanel3">
+          <div class="confirm-card">
+            <div class="cc-row"><span>Event</span><strong id="ccEvent">—</strong></div>
+            <div class="cc-row"><span>Date</span><strong id="ccDate">—</strong></div>
+            <div class="cc-row"><span>Name</span><strong id="ccName">—</strong></div>
+            <div class="cc-row"><span>Email</span><strong id="ccEmail">—</strong></div>
+            <div class="cc-row"><span>Phone</span><strong id="ccPhone">—</strong></div>
+            <div class="cc-row"><span>Tickets</span><strong id="ccQty">—</strong></div>
+            <div class="cc-row cc-row--total"><span>Total Due</span><strong id="ccTotal">—</strong></div>
+          </div>
+          <p class="confirm-note">By confirming you agree to our <a href="#" class="link-gold">cancellation policy</a>. A confirmation email will be sent to your inbox.</p>
+          <div class="mstep-nav two">
+            <button type="button" class="btn-step-back" id="step3Back">← Back</button>
+            <button type="submit" class="btn-confirm" id="confirmBtn">
+              <span class="cb-text">Confirm Booking</span>
+              <span class="cb-icon">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ── SUCCESS STATE ── -->
+        <div class="modal-success" id="modalSuccess" style="display:none">
+          <div class="success-icon">🎉</div>
+          <h4 class="success-h">Booking Confirmed!</h4>
+          <p class="success-p">Thank you! A confirmation has been sent to your email. We look forward to seeing you on the floor.</p>
+          <div class="success-ref">Ref# <strong id="successRef"></strong></div>
+          <button type="button" class="btn-gold" id="successClose" style="width:100%;margin-top:24px">Done</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- ══════════════ SCRIPTS ══════════════ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
